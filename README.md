@@ -32,7 +32,7 @@ Dream       : Become a Software Engineer
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=dart,git,html,css,js,php,cs,mariadb,shell,mysql" />
+<img src="https://skillicons.dev/icons?i=dart,git,html,css,js,php,cs,mysql" />
 
 </p>
 
