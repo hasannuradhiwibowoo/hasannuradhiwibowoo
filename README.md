@@ -23,8 +23,8 @@ PS C:\Users\Hasan> whoami
 
 Name        : Hasan Adhi Wibowo
 School      : SMKN 1 Bantul
-Editor      : VS Code • Antigravity • Android Studio
-Learning    : Laravel • HTML • CSS • JS • Dart & Flutter • Cybersecurity • Database/Backend
+Hobby       : Playing game, badminton, and research
+Learning    : Laravel • HTML • CSS • JS • Dart & Flutter • Cybersecurity • Dev Ops
 Dream       : Become a Software Engineer
 ```
 
@@ -32,7 +32,7 @@ Dream       : Become a Software Engineer
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=windows,vscode,git,github,html,css,js,php,laravel,cs,dotnet,kotlin,androidstudio,mysql,sqlite" />
+<img src="https://skillicons.dev/icons?i=dart,git,html,css,js,php,cs,mariadb,shell,mysql" />
 
 </p>
 
